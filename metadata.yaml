@@ -1,5 +1,5 @@
 homepage: https://masleads.es
 documentation: https://github.com/Mas-Leads/masleads-gtm-template#readme
 versions:
-  - sha: 5cccde8999fc1427701c1d166f0575a4fdd87724
+  - sha: cffc16971bf97179fd5fc27828cc0f2d5dac2ea8
     changeNotes: Initial release of the official MasLeads Website Visitors GTM template.
